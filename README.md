@@ -2,12 +2,12 @@
 [![platform](https://img.shields.io/badge/platform-flutter-45d2fd.svg)](https://flutter.dev/)
 [![pub package](https://img.shields.io/pub/v/smartpolice_maps.svg)](https://pub.dev/packages/smartpolice_maps)
 
-A Flutter plugin that provides a [SmartPolice Maps](https://map4d.vn/) widget.
+A Flutter plugin that provides a [SmartPolice Maps](https://map-smartpolice.map4d.vn/) widget.
 
 ## Requires
 
 - Flutter 3.44.8 and Dart 3.12.0 or later.
-- Map4d Access Key, get at <https://map.map4d.vn/developer/key>
+- Smart Police Access Key, get at <https://map-smartpolice.map4d.vn/developer/key>
 
 ### Android
 
