@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'smartpolice_maps'
-  s.version          = '1.0.0'
+  s.version          = '1.0.2'
   s.summary          = 'SmartPolice Maps SDK for Flutter'
   s.description      = <<-DESC
   A Flutter plugin that provides a MFMapView widget.
