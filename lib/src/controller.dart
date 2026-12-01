@@ -1,4 +1,4 @@
-part of map4d_map;
+part of '../map4d_map.dart';
 
 class MFMapViewController {
   final int mapId;

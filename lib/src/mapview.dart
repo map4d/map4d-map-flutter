@@ -1,4 +1,4 @@
-part of map4d_map;
+part of '../map4d_map.dart';
 
 /// Pass to [Map4dMap.onMapCreated] to receive a [MFMapViewController] when the map is created.
 typedef MFMapCreatedCallback = void Function(MFMapViewController controller);
