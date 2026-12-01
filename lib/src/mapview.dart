@@ -1,7 +1,7 @@
 part of map4d_map;
 
 /// Pass to [Map4dMap.onMapCreated] to receive a [MFMapViewController] when the map is created.
-typedef void MFMapCreatedCallback(MFMapViewController controller);
+typedef MFMapCreatedCallback = void Function(MFMapViewController controller);
 
 /// Error thrown when an unknown map object ID is provided to a method.
 class UnknownMapObjectIdError extends Error {
