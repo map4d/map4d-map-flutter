@@ -161,17 +161,17 @@ class MFDirectionsRenderer implements MapsObject {
     addIfPresent('directions', directions);
     addIfPresent('activedIndex', activedIndex);
     addIfPresent('activeStrokeWidth', activeStrokeWidth);
-    addIfPresent('activeStrokeColor', activeStrokeColor.value);
+    addIfPresent('activeStrokeColor', activeStrokeColor.toARGB32());
     addIfPresent('activeOutlineWidth', activeOutlineWidth);
-    addIfPresent('activeOutlineColor', activeOutlineColor.value);
+    addIfPresent('activeOutlineColor', activeOutlineColor.toARGB32());
     addIfPresent('inactiveStrokeWidth', inactiveStrokeWidth);
-    addIfPresent('inactiveStrokeColor', inactiveStrokeColor.value);
+    addIfPresent('inactiveStrokeColor', inactiveStrokeColor.toARGB32());
     addIfPresent('inactiveOutlineWidth', inactiveOutlineWidth);
-    addIfPresent('inactiveOutlineColor', inactiveOutlineColor.value);
+    addIfPresent('inactiveOutlineColor', inactiveOutlineColor.toARGB32());
     addIfPresent('originPOIOptions', originPOIOptions.toJson());
     addIfPresent('destinationPOIOptions', destinationPOIOptions.toJson());
 
-    if (routes != null && routes.length > 0) {
+    if (routes.isNotEmpty) {
       json['routes'] = _routesToJson();
     }
 

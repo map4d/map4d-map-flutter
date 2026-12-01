@@ -1,3 +1,26 @@
+## Next
+
+## 3.2.0
+
+* [iOS] Add Swift Package Manager support
+* Require Flutter 3.44.8, Dart 3.12.0, and iOS 13.0 or later.
+
+## 3.1.0
+
+* Upgrade Map4dMap SDK
+
+## 3.0.3
+
+* [Android] Remove deprecated source for Android Platform
+
+## 3.0.2
+
+* [Android] Use Map4dMap SDK v3.2.+ (>=3.2.7)
+
+## 3.0.1
+
+* [Android] Support AGP v8
+
 ## 3.0.0
 
 Changed the approach to 3D mode.

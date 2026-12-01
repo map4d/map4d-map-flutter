@@ -118,7 +118,7 @@ class MFPOI implements MapsObject<MFPOI> {
     addIfPresent('consumeTapEvents', consumeTapEvents);
     addIfPresent('position', position.toJson());
     addIfPresent('title', title);
-    addIfPresent('titleColor', titleColor.value);
+    addIfPresent('titleColor', titleColor.toARGB32());
     // addIfPresent('subtitle', subtitle);
     addIfPresent('icon', icon.toJson());
     addIfPresent('type', type);
