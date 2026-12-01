@@ -1,5 +1,6 @@
+import 'dart:ui' show Color;
+
 import 'package:collection/collection.dart';
-import 'package:flutter/material.dart' show Color, Colors;
 import 'package:meta/meta.dart' show immutable;
 
 import 'directions.dart';
@@ -23,11 +24,11 @@ class MFDirectionsRenderer implements MapsObject {
     this.directions = "",
     this.activedIndex = 0,
     this.activeStrokeWidth = 8,
-    this.activeStrokeColor = Colors.blue,
+    this.activeStrokeColor = const Color(0xFF2196F3),
     this.activeOutlineWidth = 2,
     this.activeOutlineColor = const Color(0xFF0D47A1),
     this.inactiveStrokeWidth = 8,
-    this.inactiveStrokeColor = Colors.blueGrey,
+    this.inactiveStrokeColor = const Color(0xFF607D8B),
     this.inactiveOutlineWidth = 1,
     this.inactiveOutlineColor = const Color(0xFF263238),
     this.originPOIOptions = const MFDirectionsPOIOptions(),
@@ -161,13 +162,13 @@ class MFDirectionsRenderer implements MapsObject {
     addIfPresent('directions', directions);
     addIfPresent('activedIndex', activedIndex);
     addIfPresent('activeStrokeWidth', activeStrokeWidth);
-    addIfPresent('activeStrokeColor', activeStrokeColor.value);
+    addIfPresent('activeStrokeColor', activeStrokeColor.toARGB32());
     addIfPresent('activeOutlineWidth', activeOutlineWidth);
-    addIfPresent('activeOutlineColor', activeOutlineColor.value);
+    addIfPresent('activeOutlineColor', activeOutlineColor.toARGB32());
     addIfPresent('inactiveStrokeWidth', inactiveStrokeWidth);
-    addIfPresent('inactiveStrokeColor', inactiveStrokeColor.value);
+    addIfPresent('inactiveStrokeColor', inactiveStrokeColor.toARGB32());
     addIfPresent('inactiveOutlineWidth', inactiveOutlineWidth);
-    addIfPresent('inactiveOutlineColor', inactiveOutlineColor.value);
+    addIfPresent('inactiveOutlineColor', inactiveOutlineColor.toARGB32());
     addIfPresent('originPOIOptions', originPOIOptions.toJson());
     addIfPresent('destinationPOIOptions', destinationPOIOptions.toJson());
 

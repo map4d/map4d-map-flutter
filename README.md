@@ -4,11 +4,14 @@
 
 A Flutter plugin that provides a [SmartPolice Maps](https://map4d.vn/) widget.
 
-## Minium Android/iOS SDK version support
+## Requires
+
+- Flutter 3.44.8 and Dart 3.12.0 or later.
+- Map4d Access Key, get at <https://map.map4d.vn/developer/key>
 
 ### Android
 
-Required Android SDK 21 or higher
+- Android SDK 21 or higher
 
 Set `minSdkVersion` in `android/app/build.gradle`
 
@@ -22,7 +25,9 @@ android {
 
 ### iOS
 
-Required iOS 12.0 or higher
+- iOS 13.0 or later
+
+Swift Package Manager is enabled by default. Build the app to migrate its Xcode project. See the [Flutter SwiftPM integration guide](https://docs.flutter.dev/packages-and-plugins/swift-package-manager/for-app-developers).
 
 ## Require API key
 
@@ -42,6 +47,8 @@ Provide access key from `android/app/src/main/AndroidManifest.xml`
 </manifest>
 ```
 
+- *Replace `YOUR_KEY_HERE` by your access key*
+
 ### iOS
 
 Provide access key from `ios/Runner/Info.plist`
@@ -50,6 +57,7 @@ Provide access key from `ios/Runner/Info.plist`
 <key>Map4dMapAccessKey</key>
 <string>YOUR_KEY_HERE</string>
 ```
+- *Replace `YOUR_KEY_HERE` by your access key*
 
 ## Simple Usage
 

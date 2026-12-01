@@ -43,7 +43,7 @@ class MFDirectionsPOIOptions {
     }
 
     if (titleColor != null) {
-      json['titleColor'] = titleColor!.value;
+      json['titleColor'] = titleColor!.toARGB32();
     }
 
     json['visible'] = visible;
