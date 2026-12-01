@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:map4d_map/map4d_map.dart';
+import 'package:ipostmap_flutter/ipostmap.dart';
 
 void main() {
   test('circle serializes its default fill and stroke colors', () {
