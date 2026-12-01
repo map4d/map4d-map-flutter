@@ -8,7 +8,7 @@ buildscript {
     }
 
     dependencies {
-        classpath 'com.android.tools.build:gradle:8.1.0'
+        classpath 'com.android.tools.build:gradle:8.1.1'
     }
 }
 
@@ -25,9 +25,20 @@ apply plugin: 'com.android.library'
 
 android {
     namespace "vn.map4d.map.map4d_map"
-    compileSdkVersion 33
+    compileSdkVersion 34
     defaultConfig {
         minSdkVersion 21
+    }
+}
+
+// Flutter may apply Kotlin to this module; keep its bytecode target aligned with Java.
+plugins.withId('org.jetbrains.kotlin.android') {
+    tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+        compilerOptions.jvmTarget.set(project.provider {
+            org.jetbrains.kotlin.gradle.dsl.JvmTarget.fromTarget(
+                project.extensions.getByName('android').compileOptions.targetCompatibility.toString()
+            )
+        })
     }
 }
 
