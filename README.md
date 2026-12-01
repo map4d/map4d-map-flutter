@@ -2,14 +2,13 @@
 [![ipostmap](https://img.shields.io/badge/ipostmap-yellow)](https://ipostmap.vn/)
 [![platform](https://img.shields.io/badge/platform-flutter-45d2fd.svg)](https://flutter.dev/)
 [![pub package](https://img.shields.io/pub/v/ipostmap_flutter.svg)](https://pub.dev/packages/ipostmap_flutter)
-[![github issues](https://img.shields.io/github/issues/ipostmap/ipostmap-flutter)](https://github.com/ipostmap/ipostmap-flutter/issues)
 
 A Flutter plugin that provides a [iPostMap](https://ipostmap.vn/) widget.
 
 ## Requires
 
 - Flutter 3.44.8 and Dart 3.12.0 or later.
-- Map4d Access Key, get at <https://map.map4d.vn/developer/key>
+- iPostMap Access Key, get at <https://map.ipostmap.vn/developer/key>
 
 ### Android
 

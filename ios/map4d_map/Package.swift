@@ -9,14 +9,14 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "FlutterFramework", path: "../FlutterFramework"),
-        .package(url: "https://github.com/map4d/map4d-map-ios-sdk.git", from: "3.4.0"),
+        .package(url: "https://github.com/map4d/ipostmap-ios-sdk.git", from: "3.1.0"),
     ],
     targets: [
         .target(
             name: "map4d_map",
             dependencies: [
                 .product(name: "FlutterFramework", package: "FlutterFramework"),
-                .product(name: "Map4dMap", package: "map4d-map-ios-sdk"),
+                .product(name: "iPostMap", package: "ipostmap-ios-sdk"),
             ],
             cSettings: [
                 .headerSearchPath("include/map4d_map"),

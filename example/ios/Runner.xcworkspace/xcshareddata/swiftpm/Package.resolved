@@ -1,12 +1,12 @@
 {
   "pins" : [
     {
-      "identity" : "map4d-map-ios-sdk",
+      "identity" : "ipostmap-ios-sdk",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/map4d/map4d-map-ios-sdk.git",
+      "location" : "https://github.com/map4d/ipostmap-ios-sdk.git",
       "state" : {
-        "revision" : "25a20007657fc9f2acd711764b5e4f2451d3591d",
-        "version" : "3.4.0"
+        "revision" : "17776eb73bc174b5c00cff7680542f4ac4ce584c",
+        "version" : "3.1.0"
       }
     }
   ],
