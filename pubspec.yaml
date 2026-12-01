@@ -1,9 +1,7 @@
 name: ipostmap_flutter
-version: 3.0.0
+version: 3.2.0
 description: A Flutter plugin for integrating iPostMap in iOS and Android applications.
 homepage: https://ipostmap.vn
-repository: https://github.com/ipostmap/ipostmap-flutter
-issue_tracker: https://github.com/ipostmap/ipostmap-flutter/issues
 
 environment:
   sdk: ^3.12.0

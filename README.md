@@ -85,7 +85,7 @@ class MyApp extends StatelessWidget {
 }
 ```
 
-See [example](https://github.com/ipostmap/ipostmap-flutter/tree/ipostmap/example) directory for more examples
+See [example](https://github.com/map4d/map4d-map-flutter/tree/ipostmap/example) directory for more examples
 
 ## Documents
 
