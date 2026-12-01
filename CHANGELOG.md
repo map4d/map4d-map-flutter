@@ -1,5 +1,10 @@
 ## Next
 
+## 3.2.2
+
+* Use generic function syntax for callback typedefs
+* Fix Android build compatibility
+
 ## 3.2.1
 
 * Remove Material imports from the plugin and use core Flutter libraries.
