@@ -1,5 +1,7 @@
 ## Next
 
+## 3.2.1
+
 * Remove Material imports from the plugin and use core Flutter libraries.
 
 ## 3.2.0
